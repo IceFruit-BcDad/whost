@@ -96,4 +96,4 @@ internal/ui/      表格 / JSON 输出
 
 ## 许可证
 
-见仓库根目录。
+MIT — 详见 [LICENSE](LICENSE)。
